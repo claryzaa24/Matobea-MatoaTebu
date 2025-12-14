@@ -1,0 +1,81 @@
+
+:root{
+  /* Background */
+  --dark-bg: #3E0C11;                /* maroon gelap elegan (lebih gelap) */
+  --light-bg: #F8F7F5;               /* putih modern sedikit warm */
+  
+  /* Primary / Secondary */
+  --primary-color: #5A1117;          /* maroon utama */
+  --secondary-color: #7A1A22;        /* maroon hover lebih terang */
+
+  /* Accent Colors */
+  --third-color: #D8CFC4;            /* beige-cream premium */
+  --fourth-color: #EDE6DD;           /* cream soft aesthetic */
+
+  /* Text Colors */
+  --text-color: #362A29;             /* dark brown professional */
+  --text-secondary: #6E5F5E;         /* coklat abu elegan */
+  --text-color-dark: #440c11;        /* maroon untuk judul */
+  --text-color-light: #FFFFFF;       /* teks putih */
+
+  /* Titles */
+  --title-color: #430208;            /* maroon lebih vivid, beda dari primary */
+
+  /* Borders */
+  --border-color: #CFC6BD;           /* cream border */
+  --border-color-dark: #AF9A81;      /* gold-brown lembut */
+  --border-color-light: #E3DCD3;     /* cream lebih terang */
+
+  /* Shadow */
+  --shadow: 0px 10px 40px rgba(0,0,0,0.10); /* shadow premium */
+}
+
+
+
+html {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--text-color);
+  margin: 0 !important;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: 0 !important;
+  touch-action: pan-y, pan-x;
+  transition: all 0.4s cubic-bezier(0.57, 0.25, 0.33, 1) 0s;
+}
+.container{
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+}
+
+@media (min-width: 2100px) {
+  .container{
+    max-width: 1600px;
+  }
+}
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+}

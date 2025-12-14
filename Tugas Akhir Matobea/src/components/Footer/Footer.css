@@ -1,0 +1,174 @@
+/* ================================
+   FOOTER WRAPPER
+================================ */
+.f-wrapper {
+  background-color:#5d272e;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 28rem;
+}
+
+/* ================================
+   FOOTER CARD (BATAS BESAR)
+================================ */
+.footer-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 1200px;
+  border-radius: 25px;
+  padding: 3rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  box-shadow: 0 20px 55px rgba(122, 15, 29, 0.07); /* maroon shadow */
+  border: 2px solid rgba(122, 15, 29, 0.1); /* subtle maroon border */
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+/* Hover efek besar */
+.footer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 70px rgba(122, 15, 29, 0.12);
+}
+
+/* ================================
+   LEFT SIDE
+================================ */
+.footer-left {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.footer-brand {
+  font-size: 2.1rem;
+  color: #7a0f1d; /* maroon utama */
+  font-weight: 800;
+}
+
+.footer-sub {
+  font-size: 1rem;
+  color: #6a5a58; /* soft dark brown */
+}
+
+.footer-emailbox {
+  margin: 1rem 0;
+}
+
+.footer-note {
+  font-size: 1rem;
+  color: #7f6f6d;
+  max-width: 330px;
+}
+
+/* ================================
+   RIGHT GRID (MENU)
+================================ */
+.footer-links {
+  flex: 1.8;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.col h4 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #7a0f1d; /* maroon heading */
+  font-weight: 700;
+}
+
+.col span {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #6a5a58;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.col span:hover {
+  color: #a01224; /* maroon terang saat hover */
+  transform: translateX(4px);
+}
+
+/* ================================
+   BOTTOM TEXT
+================================ */
+.footer-bottom {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #7f6f6d;
+  text-align: center;
+  width: 100%;
+}
+
+/* ================================
+   FIXED RESPONSIVE — TANPA UBAH STYLE INTI
+================================ */
+
+/* Footer wrapper jangan fix height */
+@media (max-width: 1200px) {
+  .f-wrapper {
+    height: auto;       /* biar tidak terpotong */
+    padding: 2rem 1.5rem;
+  }
+
+  .footer-card {
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-card {
+    flex-direction: column;
+    padding: 2.5rem 2rem;  /* mengecil supaya tidak mepet */
+    gap: 2rem;
+  }
+
+  .footer-left {
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-note {
+    max-width: 100%;
+  }
+
+  .footer-links {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .f-wrapper {
+    padding: 3rem 1rem;
+  }
+
+  .footer-card {
+    padding: 2rem 1rem;  /* memberi jarak dari tepi layar */
+    border-radius: 18px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .footer-card {
+    padding: 1.5rem 0.8rem;
+  }
+
+  .footer-brand {
+    font-size: 1.8rem;
+  }
+}
+
